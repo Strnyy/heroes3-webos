@@ -15,12 +15,13 @@ Tested on an LG 75QNED80T6A (webOS 24, Chromium 120, 1.25 GB RAM):
 
 | Works on the TV | Not verified yet |
 |---|---|
-| Start to main menu in ~7 s | Magic Remote long OK, Back and colour keys |
-| Scenario selection, adventure map (~10 s) | Battles, towns, campaigns, Hot Seat |
-| Computer players' turns (3 AI, under 5 s) | Videos (not packaged, see below) |
-| Save, app restart, load | |
+| Start to main menu in ~7 s | Magic Remote colour keys |
+| Scenario selection, adventure map (~10 s) | Playing through a campaign (selection works in a desktop browser) |
+| Computer players' turns (3 AI, under 5 s) | Hot Seat |
+| Save, app restart, load | Videos (not packaged, see below) |
 | Sound effects and music | |
-| Magic Remote pointer and clicks | |
+| Magic Remote pointer, clicks, long OK (info popups), Back | |
+| Battles and towns | |
 
 Memory use of the app process stays around 120–190 MB, so it fits comfortably
 within what webOS allows a web app.
