@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Heroes III</title>
+<style>
+html, body { margin: 0; height: 100%; background: #000; overflow: hidden; color: #f3ead6; font: 26px system-ui, sans-serif; }
+#canvas { position: absolute; inset: 0; margin: auto; width: min(100vw, 133.333vh); height: min(75vw, 100vh); display: block; outline: none; image-rendering: auto; }
+#cover { position: fixed; inset: 0; display: grid; place-content: center; gap: .6em; text-align: center; background: #0b0a08; }
+#cover[hidden] { display: none; }
+button { font: inherit; color: inherit; background: #3b3023; border: 2px solid #9b784e; border-radius: .3em; padding: .35em 1em; }
+button:focus { outline: 3px solid #ffdf75; }
+</style>
+</head>
+<body>
+<canvas id="canvas" width="800" height="600" tabindex="0"></canvas>
+<div id="cover"><h1>Heroes III</h1><div id="status">Loading engine…</div><button id="start" disabled hidden>Play</button></div>
+<script src="files.js"></script>
+<script src="music.js"></script>
+<script src="sfx.js"></script>
+<script src="boot.js"></script>
+<script src="remote.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

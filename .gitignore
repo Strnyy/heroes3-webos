@@ -1,0 +1,11 @@
+# Build outputs contain retail game data: never commit them.
+stage/
+dist/
+*.ipk
+data/
+maps/
+mp3/
+game.js
+game.wasm
+files.js
+__pycache__/

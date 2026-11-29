@@ -1,0 +1,11 @@
+{
+  "id": "com.local.heroes3",
+  "version": "0.2.0",
+  "vendor": "Local",
+  "type": "web",
+  "main": "index.html",
+  "title": "Heroes III",
+  "icon": "icon.png",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true
+}
